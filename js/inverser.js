@@ -23,6 +23,4 @@ function invertLightnessKeepHue(ctx, width, height) {
 
 if (typeof window !== "undefined") {
     window.invertLightnessKeepHue = invertLightnessKeepHue;
-    window.rgbToHsl = rgbToHsl;
-    window.hslToRgb = hslToRgb;
 }
